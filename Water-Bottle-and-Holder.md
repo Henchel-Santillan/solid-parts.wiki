@@ -1,0 +1,1 @@
+Like the Phone Stand, the Water Bottle and Holder project was also inspired by a similar project done as coursework. 
