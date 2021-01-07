@@ -4,7 +4,7 @@ From the sketches, solid models (Parts) were created using SolidWorks 2020. A fo
 
 GrabCAD Print was used to assess model material and support material consumption when arranged nominally on a tray, under the following settings:
 
-Printer: Fortus 3000 Large
+Printer: Fortus 360mc Large
 
 Tray Settings
 * Model Material: ABS M30
@@ -16,8 +16,9 @@ Model Settings
 * Body > Infill Type > Sparse
 
 Support Settings
+* Support Style: SMART
 * Use Model Material
 
 Arrange: Optimize, Model Spacing > 0.5 in
 
-Centre of mass (COM) and overall volume were also evaluated to determine design robustness and boxing dimensions for packaging. 
+Centre of mass (COM) and overall volume were also evaluated to determine design robustness and boxing dimensions for packaging.
