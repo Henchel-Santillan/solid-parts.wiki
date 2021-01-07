@@ -20,5 +20,4 @@ Support Settings
 
 Arrange: Optimize, Model Spacing > 0.5 in
 
-
 Centre of mass (COM) and overall volume were also evaluated to determine design robustness and boxing dimensions for packaging. 
