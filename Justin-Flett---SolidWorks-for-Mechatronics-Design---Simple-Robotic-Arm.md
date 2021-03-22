@@ -1,0 +1,1 @@
+Solid assembly of a simple robotic arm with 6 links and a base, with NEMA-23 and NEMA-17 stepper motors and toolbox hex fasteners. Guided build following Justin Flett's SolidWorks for Mechatronics Design course. 
